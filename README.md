@@ -17,7 +17,7 @@ Easily preview draft changes in a new tab, without all the fussy setup. This plu
 
 | Plugin version | Sanity Studio | React | Node.js |
 | -------------- | ------------- | ----- | ------- |
-| 2.x            | v6            | 19.2+ | 22.12+  |
+| 2.x            | v6, v7        | 19.2+ | 22.12+  |
 | 1.x            | v4, v5        | 18+   | 18+     |
 
 If your Studio is still on Sanity v4 or v5, install `sanity-plugin-easy-preview@^1`.
